@@ -29,6 +29,14 @@ export const monarc = {
         "Fleet management and route optimisation for delivery operations: automated dispatch, multi-stop routing, live driver tracking and proof of delivery.",
     },
     {
+      name: "Occurances",
+      image: "/images/monarc/ventures/occurances.webp",
+      url: "https://occurances.com",
+      sector: "Fintech",
+      description:
+        "A tap-to-pay payment facilitator for Ugandan vendors. Accept bank cards and mobile money funded cards on one Android phone or counter terminal, get paid into an MTN MoMo or Airtel Money wallet, and email receipts in a tap.",
+    },
+    {
       name: "Gigz",
       image: "/images/monarc/ventures/gigz.webp",
       url: "https://thegigzapp.com",
@@ -51,14 +59,6 @@ export const monarc = {
       sector: "Fintech",
       description:
         "A peer-to-peer prediction market where users create and trade positions on any real-world outcome.",
-    },
-    {
-      name: "Occurances",
-      image: "/images/monarc/ventures/occurances.webp",
-      url: "https://occurances.com",
-      sector: "Fintech",
-      description:
-        "A tap-to-pay payment facilitator for Ugandan vendors. Accept bank cards and mobile money funded cards on one Android phone or counter terminal, get paid into an MTN MoMo or Airtel Money wallet, and email receipts in a tap.",
     },
   ],
   lab: {
