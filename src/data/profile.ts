@@ -32,9 +32,9 @@ export const monarc = {
       name: "Gigz",
       image: "/images/monarc/ventures/gigz.webp",
       url: "https://thegigzapp.com",
-      sector: "Human Resource",
+      sector: "Productivity",
       description:
-        "HR management and recruitment in one platform. Source, hire and onboard staff, then manage records, leave and performance from a single system.",
+        "The workspace for growing teams. Hiring, projects and sprints, people records, leave and document signing live in one place, so a growing team runs on one system instead of a stack of disconnected tools.",
     },
     {
       name: "Zones",
@@ -56,9 +56,9 @@ export const monarc = {
       name: "Occurances",
       image: "/images/monarc/ventures/occurances.webp",
       url: "https://occurances.com",
-      sector: "Media",
+      sector: "Fintech",
       description:
-        "Clean, distraction-free content across the topics that matter, delivered straight to your devices.",
+        "A tap-to-pay payment facilitator for Ugandan vendors. Accept bank cards and mobile money funded cards on one Android phone or counter terminal, get paid into an MTN MoMo or Airtel Money wallet, and email receipts in a tap.",
     },
   ],
   lab: {
