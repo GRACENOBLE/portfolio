@@ -12,7 +12,7 @@ export const SITE = {
   alternateName: "Asiimwe Grace Noble",
   title: "Grace Noble | Founder, Monarc Engineering",
   description:
-    "Grace Noble is a Kampala-based technical founder and engineering manager. Founder & CEO of Monarc Engineering, building software that solves the physical-world inefficiencies holding economies back, and Engineering Manager at Amplified Access.",
+    "Grace Noble is a Kampala-based technical founder and engineering manager. Founder & CEO of Monarc Engineering, building technology focused on economic value addition and efficiency at scale, and Engineering Manager at Amplified Access.",
   jobTitle: "Founder & CEO, Monarc Engineering",
   /** Portrait used for the Person entity and as a fallback share image. */
   image: "/images/me.png",
