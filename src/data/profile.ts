@@ -8,7 +8,7 @@ export const about = {
   title: "About me",
   paragraphs: [
     "I'm a technical founder based in Kampala, Uganda.",
-    "I founded Monarc Engineering to build software that solves the physical-world inefficiencies holding economies back. We find the problems causing the most friction and build the specialised systems that solve them at scale.",
+    "I founded Monarc Engineering, a hardware and software engineering company. We use proven industry practice backed by rigorous research to build technology focused on economic value addition and efficiency at scale.",
     "Alongside Monarc, I'm Engineering Manager at Amplified Access, where we research and develop solutions in Natural Language Processing and its applications in community agency.",
   ],
 };
@@ -20,6 +20,14 @@ export const monarc = {
   description:
     "We start with the smallest variable that breaks at scale, use data to shape the system and move deliberately, only where the impact is real.",
   ventures: [
+    {
+      name: "Gigz",
+      image: "/images/monarc/ventures/gigz-logo.webp",
+      url: "https://thegigzapp.com",
+      sector: "Productivity",
+      description:
+        "The workspace for growing teams. Hiring, projects and sprints, people records, leave and document signing live in one place, so a growing team runs on one system instead of a stack of disconnected tools.",
+    },
     {
       name: "Blaze",
       image: "/images/monarc/ventures/blaze.webp",
@@ -35,14 +43,6 @@ export const monarc = {
       sector: "Fintech",
       description:
         "A tap-to-pay payment facilitator for Ugandan vendors. Accept bank cards and mobile money funded cards on one Android phone or counter terminal, get paid into an MTN MoMo or Airtel Money wallet, and email receipts in a tap.",
-    },
-    {
-      name: "Gigz",
-      image: "/images/monarc/ventures/gigz.webp",
-      url: "https://thegigzapp.com",
-      sector: "Productivity",
-      description:
-        "The workspace for growing teams. Hiring, projects and sprints, people records, leave and document signing live in one place, so a growing team runs on one system instead of a stack of disconnected tools.",
     },
     {
       name: "Zones",
